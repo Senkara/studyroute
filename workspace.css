@@ -1,0 +1,129 @@
+[data-testid="stMainBlockContainer"], [data-testid="stBottomBlockContainer"] {
+    max-width: 1060px;
+    padding-inline: clamp(1.25rem, 5vw, 5rem);
+}
+[data-testid="stMainBlockContainer"] { padding-top: 4.5rem; }
+[data-testid="stBottomBlockContainer"] { padding-block: .75rem 1.25rem; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stDecoration"] { display: none; }
+[data-testid="stSidebar"] { border-right: 1px solid #24364B; }
+[data-testid="stSidebarUserContent"] { padding-inline: 1.6rem; }
+[data-testid="stSidebar"] h1 {
+    font-size: 1.65rem;
+    letter-spacing: -.035em;
+    padding: 0;
+}
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
+.table-head, [data-testid="stMainBlockContainer"] [data-testid="stCaptionContainer"] {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+    color: #C7D2DF;
+    margin: .4rem 0 .25rem;
+}
+[data-testid="stSidebar"] [role="radiogroup"] { gap: .65rem; }
+[data-testid="stSidebar"] hr { margin-block: .75rem; }
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+    background: transparent;
+    border-color: #75879A;
+}
+[data-testid="stMain"] h1 {
+    color: #24364B;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    font-weight: 600;
+    letter-spacing: -.035em;
+    padding: 0;
+}
+[class*="st-key-turn_"] {
+    background: #FFFFFF;
+}
+.answer-label {
+    color: #24364B;
+    font-size: .88rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stBottom"] [data-testid="stCaptionContainer"] {
+    color: #526071;
+    overflow-wrap: anywhere;
+}
+[data-testid="stMain"] hr { margin-block: .45rem; }
+[data-testid="stMain"] [data-testid="stExpander"] { background: #F8F9FA; }
+[data-testid="stExpander"] [data-testid="stText"] {
+    font-family: Consolas, monospace;
+    font-size: .88rem;
+    overflow-wrap: anywhere;
+}
+[data-testid="stBottom"] [data-testid="stCaptionContainer"] p {
+    font-size: .825rem;
+    color: #526071;
+}
+[data-testid="stBottom"] [data-testid="stChatInput"] > div {
+    border-radius: 5px;
+    background: white;
+}
+[data-testid="stBottom"] [data-testid="stChatInputSubmitButton"] {
+    border-radius: 4px;
+    background: #24364B;
+    color: white;
+}
+[data-testid="stBottom"] [data-testid="stChatInputSubmitButton"]:disabled {
+    color: #667586;
+    background: #F1F2F4;
+}
+[data-testid="stBottom"] [data-testid="stChatInputSubmitButton"]:enabled:hover {
+    background: #BD6845;
+}
+.st-key-examples {
+    margin-top: 1rem;
+    border: 1px solid #D9DDE2;
+    border-radius: 5px;
+    overflow: hidden;
+    background: white;
+    --topic-width: clamp(10rem, 18vw, 14rem);
+}
+.table-head {
+    padding: .9rem 1.4rem;
+    background: #E9EDF1;
+    color: #47586A;
+}
+.table-head, .st-key-examples button p {
+    display: grid;
+    grid-template-columns: var(--topic-width) 1fr;
+    gap: 1rem;
+    align-items: center;
+    text-align: left;
+}
+.st-key-examples button {
+    justify-content: space-between;
+    min-height: 4rem;
+    padding: 1rem 1.4rem;
+    border: 0;
+    border-top: 1px solid #D9DDE2;
+    border-radius: 0;
+    background: white;
+    color: #25282D;
+    box-shadow: none;
+}
+.st-key-examples button > div,
+.st-key-examples button [data-has-shortcut],
+.st-key-examples button [data-testid="stMarkdownContainer"] {
+    width: 100%;
+}
+.st-key-examples button [data-testid="stMarkdownContainer"] { min-width: 0; }
+.st-key-examples button p { font-size: .95rem; }
+.st-key-examples button strong { color: #24364B; font-weight: 600; }
+.st-key-examples button [data-testid="stIconMaterial"] { color: #BD6845; }
+.st-key-examples button:hover { background: #F8F9FA; color: #24364B; }
+.st-key-examples button:focus-visible { outline: 2px solid #BD6845; outline-offset: -2px; }
+@media (max-width: 950px) {
+    .table-head span:first-child { display: none; }
+    .table-head, .st-key-examples button p { display: block; }
+    .st-key-examples button strong { display: block; margin-bottom: .25rem; }
+    .st-key-examples button { padding: .85rem 1rem; }
+    .st-key-examples { margin-top: .5rem; }
+}

@@ -1,0 +1,65 @@
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+secrets.toml
+secrets/
+credentials*.json
+*api_keys*.json
+*.key
+*.pem
+*.p12
+
+# Python environments, bytecode and tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Temporary uploads, evaluation locks and profiling output
+uploads/
+tmp/
+temp/
+*.tmp
+*.log
+server.jsonl
+results/project3/*.csv.lock
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Local editor and OS files
+~$*
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local submission archive
+StudyRoute_Submission.zip
+# Personal reports and study guides
+reports/
+
+# Course materials and generated document indexes
+docs/
+chroma_db/
+data/
+models/
+results/
+
+# Submission archives
+*.zip
+project3_results/

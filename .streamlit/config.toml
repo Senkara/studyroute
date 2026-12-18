@@ -1,0 +1,25 @@
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+codeFont = "monospace"
+primaryColor = "#BD6845"
+backgroundColor = "#F1F2F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#25282D"
+borderColor = "#D9DDE2"
+baseRadius = "5px"
+buttonRadius = "5px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#24364B"
+secondaryBackgroundColor = "#31465E"
+textColor = "#FFFFFF"
+borderColor = "#526478"
